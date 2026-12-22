@@ -13,3 +13,6 @@ Python 3.13, standard library only, no network:
 ```sh
 python3 main.py
 ```
+
+![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/Mahgal/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/Mahgal/u-zbgdsb-the-funniest-one-line-excuse-your-printer-f54d5a5c/reward.svg)
